@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in - TripNest</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">✈ Trip<span>Nest</span></a>
+      <button class="menu-btn" id="menu-btn">☰</button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="budget.html">Budget</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="login.html" class="active">Log in</a></li>
+        <li><a href="register.html" class="btn">Sign up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="auth">
+    <div class="auth-card">
+
+      <div class="auth-image auth-image-login">
+        <h2>Your next trip starts here</h2>
+        <p>Log in and see your saved trips.</p>
+      </div>
+
+      <form class="auth-box" id="login-form">
+        <h1>Welcome back</h1>
+        <p>Log in to see your trips.</p>
+
+        <label for="login-email">Email</label>
+        <input type="email" id="login-email" placeholder="you@example.com">
+
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" class="password" placeholder="Your password">
+
+        <label class="check">
+          <input type="checkbox" id="show-password">
+          Show password
+        </label>
+
+        <p class="error" id="login-error"></p>
+
+        <button type="submit" class="btn btn-full">Log in</button>
+
+        <p class="auth-link">
+          No account? <a href="register.html">Sign up</a>
+        </p>
+      </form>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <div>
+        <a href="index.html" class="logo">✈ Trip<span>Nest</span></a>
+        <p>Plan your next trip in a few simple steps.</p>
+      </div>
+
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="planner.html">Plan my trip</a></li>
+          <li><a href="budget.html">Budget</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="login.html">Log in</a></li>
+          <li><a href="register.html">Sign up</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>info@tripnest.com</li>
+          <li>Prishtina, Kosovo</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="copy">&copy; 2026 TripNest. Web Design project.</p>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/password.js"></script>
+  <script src="js/validation.js"></script>
+
+</body>
+</html>
