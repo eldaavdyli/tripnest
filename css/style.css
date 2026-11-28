@@ -1,0 +1,75 @@
+/* =========================================
+   TripNest - style.css (stili "Dark luxury")
+   ========================================= */
+
+/* ---------- 1. Baza (Edrina) ---------- */
+
+/* ---------- 3. Header dhe nav (Elda) ---------- */
+
+.site-header {
+  background-color: #1c2633;
+  border-bottom: 1px solid rgba(212, 163, 115, 0.25);
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #e8e6e3;
+}
+.logo span {
+  color: #d4a373;
+}
+
+.menu-btn {
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: #d4a373;
+  cursor: pointer;
+}
+/* menyja ne telefon, hapet me menu.js */
+.nav-links {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.nav-links.open {
+  display: flex;
+}
+
+.nav-links a {
+  display: block;
+  padding: 8px 12px;
+  color: #e8e6e3;
+  font-size: 14px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #d4a373;
+}
+
+@media (min-width: 800px) {
+  .menu-btn {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    margin-top: 0;
+  }
+}
