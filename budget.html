@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Budget - TripNest</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600;700&display=swap"rel="stylesheet"/> 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">✈ Trip<span>Nest</span></a>
+
+      <button class="menu-btn" id="menu-btn">☰</button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="budget.html" class="active">Budget</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="login.html">Log in</a></li>
+        <li><a href="register.html" class="btn">Sign up</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <section class="page-title title-budget">
+      <div class="container">
+        <h1>Budget</h1>
+        <p>How much your last planned trip will cost.</p>
+      </div>
+    </section>
+
+
+    <section class="section container two-columns">
+
+      <div class="box">
+
+        <h2 id="budget-title">No trip yet</h2>
+
+        <p id="no-budget">
+          First <a href="planner.html">plan a trip</a>
+          and the budget will show here.
+        </p>
+
+        <table id="budget-table">
+
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>How</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+
+          <tbody id="budget-list">
+          </tbody>
+
+          <tfoot>
+            <tr>
+              <td colspan="2">Total</td>
+              <td id="budget-total"></td>
+            </tr>
+          </tfoot>
+
+        </table>
+
+      </div>
+
+      <aside class="box">
+
+        <h2>Tips to save money</h2>
+
+        <ul class="tips">
+          <li>✓ Book your flight 2-3 months before.</li>
+          <li>✓ Travel outside of summer.</li>
+          <li>✓ Eat where the locals eat.</li>
+          <li>✓ Use public transport.</li>
+        </ul>
+
+      </aside>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="container footer-content">
+
+      <div>
+        <a href="index.html" class="logo">✈ Trip<span>Nest</span></a>
+        <p>Plan your next trip in a few simple steps.</p>
+      </div>
+
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="planner.html">Plan my trip</a></li>
+          <li><a href="budget.html">Budget</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="login.html">Log in</a></li>
+          <li><a href="register.html">Sign up</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>info@tripnest.com</li>
+          <li>Prishtina, Kosovo</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="copy">&copy; 2026 TripNest. Web Design project.</p>
+
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/budget.js"></script>
+
+</body>
+</html>

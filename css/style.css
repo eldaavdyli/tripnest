@@ -1,4 +1,122 @@
 /* ---------- 1. Baza (Edrina) ---------- */
+/* =========================================
+   TripNest - style.css  (stili "Dark luxury")
+   Ngjyrat: #1c2633 (sfondi i erret), #263243 (kutite),
+            #d4a373 (ari), #e8e6e3 (teksti), #b4bdc6 (teksti i zbehte)
+   Fontet: Playfair Display (titujt), Poppins (teksti)
+   ========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* faqja eshte e erret, prandaj edhe fushat e browser-it dalin te erreta */
+html {
+  color-scheme: dark;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #1c2633;
+  color: #e8e6e3;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+}
+
+a {
+  color: #d4a373;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  color: inherit;
+  font-family: inherit;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+/* tekst i vogel me ngjyre ari mbi titujt e seksioneve */
+.label {
+  color: #d4a373;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+.section-text {
+  color: #b4bdc6;
+  margin-bottom: 25px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 50px 0;
+}
+
+.center {
+  text-align: center;
+  margin-top: 30px;
+}
+/* ---------- 2. Butonat(Edrina) ---------- */
+.btn {
+  display: inline-block;
+  background-color: #d4a373;
+  color: #1c2633;
+  padding: 13px 28px;
+  border: 1px solid #d4a373;
+  border-radius: 2px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #e6bd8f;
+  border-color: #e6bd8f;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #d4a373;
+}
+
+.btn-outline:hover {
+  background-color: #d4a373;
+  color: #1c2633;
+}
+
+.btn-small {
+  padding: 7px 14px;
+  font-size: 11px;
+}
+
+.btn-full {
+  width: 100%;
+  margin-top: 25px;
+}
 
 /* ---------- 3. Header dhe nav (Elda) ---------- */
 
@@ -269,6 +387,64 @@
 .feature p {
   color: #b4bdc6;
 }
+/* ---------- 7. Kutite dhe format(Edrina) ---------- */
+.two-columns {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.box {
+  flex: 1;
+  background-color: #263243;
+  border: 1px solid rgba(212, 163, 115, 0.2);
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  overflow-x: auto;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #b4bdc6;
+  margin: 18px 0 6px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #3b4859;
+  border-radius: 2px;
+  font-size: 16px;
+  font-family: inherit;
+  background-color: #1c2633;
+  color: #e8e6e3;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #d4a373;
+}
+
+.check {
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: normal;
+  font-size: 15px;
+}
+
+.check input {
+  width: auto;
+  accent-color: #d4a373;
+}
 
 /* ---------- 8. CTA (Elda) ---------- */
 .cta {
@@ -289,6 +465,135 @@
 .cta p {
   color: #d6d3cf;
   margin: 15px 0 25px;
+}
+/* ---------- 9. Tabelat (Budget, Profile) ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #3b4859;
+}
+
+th {
+  color: #d4a373;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-bottom: 1px solid #d4a373;
+}
+
+tfoot td {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  color: #d4a373;
+  border-bottom: none;
+}
+
+.tips li {
+  padding: 8px 0;
+  color: #d6d3cf;
+}
+/* ---------- Log in dhe Sign up ---------- */
+.auth {
+  display: flex;
+  justify-content: center;
+  padding: 60px 5%;
+}
+
+/* karta me foto majtas dhe formen djathtas (ne telefon njera mbi tjetren) */
+.auth-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 900px;
+  border-radius: 22px;
+  overflow: hidden;
+  background-color: #263243;
+  border: 1px solid rgba(212, 163, 115, 0.3);
+}
+
+.auth-image {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 200px;
+  padding: 30px;
+  color: white;
+  background-size: cover;
+  background-position: center;
+}
+
+.auth-image-login {
+  background-image: linear-gradient(transparent, rgba(10, 12, 16, 0.85)), url("../img/santorini.jpg");
+}
+
+.auth-image-register {
+  background-image: linear-gradient(transparent, rgba(10, 12, 16, 0.85)), url("../img/bali.jpg");
+}
+
+.auth-box {
+  flex: 1;
+  padding: 40px;
+}
+
+.auth-box p {
+  color: #b4bdc6;
+}
+
+.error {
+  color: #ff7b72;
+  margin-top: 10px;
+}
+
+.auth-link {
+  text-align: center;
+  margin-top: 15px;
+}
+/* ---------- 10. Footer ---------- */
+.site-footer {
+  background-color: #161e29;
+  color: #b4bdc6;
+  padding-top: 50px;
+  border-top: 1px solid rgba(212, 163, 115, 0.25);
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.site-footer h4 {
+  color: #d4a373;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.site-footer li {
+  padding: 3px 0;
+}
+
+.site-footer a {
+  color: #b4bdc6;
+}
+
+.site-footer a:hover {
+  color: #d4a373;
+}
+
+.copy {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 1px solid #2c3846;
+  font-size: 13px;
 }
 
 /* ---------- Media queries (laptop) ---------- */
@@ -359,5 +664,37 @@
 
   .cta h2 {
     font-size: 44px;
+  }
+}
+/* ---------- 11. Media query: ekrane te medha (800px e me shume) ---------- */
+@media (min-width: 800px) {
+  .menu-btn {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    margin-top: 0;
+  }
+
+  .two-columns,
+  .row,
+  .footer-content,
+  .auth-card {
+    flex-direction: row;
+  }
+
+  .auth-image {
+    flex: 1;
+  }
+
+  .footer-content div {
+    flex: 1;
+  }
+
+  .row {
+    gap: 15px;
   }
 }
