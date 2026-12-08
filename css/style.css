@@ -1,10 +1,6 @@
+/* TripNest - stilet e faqes */
+
 /* ---------- 1. Baza (Edrina) ---------- */
-/* =========================================
-   TripNest - style.css  (stili "Dark luxury")
-   Ngjyrat: #1c2633 (sfondi i erret), #263243 (kutite),
-            #d4a373 (ari), #e8e6e3 (teksti), #b4bdc6 (teksti i zbehte)
-   Fontet: Playfair Display (titujt), Poppins (teksti)
-   ========================================= */
 
 * {
   margin: 0;
@@ -12,7 +8,6 @@
   box-sizing: border-box;
 }
 
-/* faqja eshte e erret, prandaj edhe fushat e browser-it dalin te erreta */
 html {
   color-scheme: dark;
 }
@@ -50,7 +45,6 @@ h2 {
   margin-bottom: 15px;
 }
 
-/* tekst i vogel me ngjyre ari mbi titujt e seksioneve */
 .label {
   color: #d4a373;
   font-size: 12px;
@@ -193,7 +187,6 @@ h2 {
   background-position: center;
 }
 
-/* ne telefon teksti del i pari, shigjetat poshte tij */
 .hero-text {
   order: -1;
   width: 100%;
@@ -505,7 +498,6 @@ tfoot td {
   padding: 60px 5%;
 }
 
-/* karta me foto majtas dhe formen djathtas (ne telefon njera mbi tjetren) */
 .auth-card {
   display: flex;
   flex-direction: column;
@@ -556,6 +548,56 @@ tfoot td {
 .auth-link {
   text-align: center;
   margin-top: 15px;
+}
+
+/* ---------- 9. Planner (Elda) ---------- */
+.row {
+  display: flex;
+  flex-direction: column;
+}
+
+.row div {
+  flex: 1;
+}
+
+.trip-image {
+  height: 200px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  background-image: url("../img/santorini.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.trip-result h2 {
+  color: #d4a373;
+}
+
+.trip-result p {
+  color: #b4bdc6;
+  margin: 5px 0 20px;
+}
+
+.trip-result ol {
+  padding-left: 20px;
+}
+
+.trip-result li {
+  padding: 10px 0;
+  border-bottom: 1px solid #3b4859;
+}
+
+.trip-result .trip-price {
+  margin-top: 20px;
+  font-size: 24px;
+  font-family: "Playfair Display", Georgia, serif;
+  color: #d4a373;
+}
+
+.trip-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 /* ---------- 10. Footer ---------- */
 .site-footer {
