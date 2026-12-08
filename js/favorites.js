@@ -38,3 +38,25 @@ for (let i = 0; i < favButtons.length; i++) {
     localStorage.setItem("savedPlaces", JSON.stringify(saved));
   });
 }
+
+const savedList = document.getElementById("saved-list");
+const noSaved = document.getElementById("no-saved");
+
+if (savedList) {
+  if (saved.length > 0) {
+    noSaved.style.display = "none";
+  }
+
+  for (const item of saved) {
+    savedList.innerHTML += `<article class="card" style="background-image: url(${item.image})">
+      <div class="card-body">
+        <h3>${item.name}</h3>
+        <p class="country">${item.country}</p>
+        <div class="card-footer">
+          <span class="price">from ${item.price} €</span>
+          <a href="planner.html" class="btn btn-small">Plan trip</a>
+        </div>
+      </div>
+    </article>`;
+  }
+}
