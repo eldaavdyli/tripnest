@@ -650,7 +650,9 @@ tfoot td {
   text-align: center;
   margin-top: 15px;
 }
-
+.error.success{
+  color: #7ee2a8;
+}
 /* ---------- 14. Footer (Edrina) ---------- */
 .site-footer {
   background-color: #161e29;
