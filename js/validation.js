@@ -23,7 +23,7 @@ if (loginForm) {
 
     if (errors.length > 0) {
       message.classList.remove("success");
-      message.textContent = errors.join(" ");
+      message.innerHTML = errors.join("<br>");
     } else {
       message.classList.add("success");
       message.textContent = "Welcome back! You are logged in.";
@@ -64,7 +64,7 @@ if (registerForm) {
 
     if (errors.length > 0) {
       message.classList.remove("success");
-      message.textContent = errors.join(" ");
+      message.innerHTML = errors.join("<br>");
     } else {
       message.classList.add("success");
       message.textContent = "Your account was created!";
