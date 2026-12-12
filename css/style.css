@@ -258,7 +258,7 @@ h2 {
 }
 
 .card:hover {
-  transform: scale(1.05);
+  transform: scale(1.02);
   border-color: #d4a373;
 }
 
