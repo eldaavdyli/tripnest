@@ -500,6 +500,11 @@ h2 {
   gap: 10px;
 }
 
+#planner-form .error {
+  color: #ff7b72;
+  margin-top: 10px;
+}
+
 /* ---------- 11. Kutite dhe format (Edrina) ---------- */
 .two-columns {
   display: flex;
