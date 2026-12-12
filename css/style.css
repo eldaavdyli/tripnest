@@ -186,6 +186,7 @@ h2 {
     url("../img/roma.jpg");
   background-size: cover;
   background-position: center;
+  position: relative;
 }
 
 .hero-text {
@@ -233,6 +234,30 @@ h2 {
 .arrow:hover {
   background-color: #d4a373;
   color: #1c2633;
+}
+
+.dots {
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+}
+
+.dot.active {
+  width: 28px;
+  border-radius: 5px;
+  background-color: #d4a373;
 }
 
 /* ---------- 5. Kartat (Elda) ---------- */

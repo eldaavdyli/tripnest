@@ -13,6 +13,7 @@ const places = [
 
 const hero = document.getElementById("hero");
 const place = document.getElementById("place");
+const dots = document.querySelectorAll(".dot");
 
 let current = 0;
 
@@ -22,6 +23,10 @@ function showSlide() {
     images[current] +
     ")";
   place.textContent = places[current];
+  for (let i = 0; i < dots.length; i++) {
+    dots[i].classList.remove("active");
+  }
+  dots[current].classList.add("active");
 }
 
 document.getElementById("next").addEventListener("click", function () {
@@ -39,3 +44,10 @@ document.getElementById("prev").addEventListener("click", function () {
   }
   showSlide();
 });
+
+for (let i = 0; i < dots.length; i++) {
+  dots[i].addEventListener("click", function () {
+    current = i;
+    showSlide();
+  });
+}
