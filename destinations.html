@@ -4,8 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Destinations - TripNest</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231c2633'/><text x='50' y='55' text-anchor='middle' dominant-baseline='middle' font-size='100' font-family='Arial' fill='%23d4a373'>&#9992;&#65038;</text></svg>"/>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"/>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231c2633'/><text x='50' y='55' text-anchor='middle' dominant-baseline='middle' font-size='75' font-family='Arial' fill='%23d4a373'>&#9992;&#65038;</text></svg>"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -24,14 +30,19 @@
         </ul>
       </nav>
     </header>
+
     <main>
-      <section class="page-header">
+      <section class="page-title title-destinations">
         <div class="container">
-          <p class="label">Destinations</p>
-          <h1>Find your next destination</h1>
-          <p class="section-text">
-            25 places on 5 continents. Save the ones you like.
-          </p>
+          <h1>Destinations</h1>
+          <p>25 amazing places on 5 continents.</p>
+          <div class="continent-links">
+            <a href="#europe" class="btn btn-outline">Europe</a>
+            <a href="#asia" class="btn btn-outline">Asia</a>
+            <a href="#africa" class="btn btn-outline">Africa</a>
+            <a href="#america" class="btn btn-outline">America</a>
+            <a href="#oceania" class="btn btn-outline">Oceania</a>
+          </div>
         </div>
       </section>
 
@@ -159,495 +170,472 @@
       <section class="section container" id="asia">
         <h2>Asia</h2>
         <div class="cards">
-          <div class="cards">
-            <article class="card" style="background-image: url(img/bali.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Bali"
-                data-image="img/bali.jpg"
-                data-country="Indonesia · Asia"
-                data-price="980"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Bali</h3>
-                <p class="country">Indonesia · Asia</p>
-                <p>Green rice fields, temples and beaches.</p>
-                <div class="card-footer">
-                  <span class="price">from 980 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="card" style="background-image: url(img/kyoto.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Kyoto"
-                data-image="img/kyoto.jpg"
-                data-country="Japan · Asia"
-                data-price="1100"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Kyoto</h3>
-                <p class="country">Japan · Asia</p>
-                <p>Old temples, gardens and traditional streets.</p>
-                <div class="card-footer">
-                  <span class="price">from 1100 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="card" style="background-image: url(img/dubai.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Dubai"
-                data-image="img/dubai.jpg"
-                data-country="UAE · Asia"
-                data-price="890"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Dubai</h3>
-                <p class="country">UAE · Asia</p>
-                <p>Tall towers, big malls and desert trips.</p>
-                <div class="card-footer">
-                  <span class="price">from 890 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="card" style="background-image: url(img/petra.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Petra"
-                data-image="img/petra.jpg"
-                data-country="Jordan · Asia"
-                data-price="760"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Petra</h3>
-                <p class="country">Jordan · Asia</p>
-                <p>An ancient city carved into pink rock.</p>
-                <div class="card-footer">
-                  <span class="price">from 760 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
-              </div>
-            </article>
-
-            <article
-              class="card"
-              style="background-image: url(img/thailand.jpg)"
+          <article class="card" style="background-image: url(img/bali.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Bali"
+              data-image="img/bali.jpg"
+              data-country="Indonesia · Asia"
+              data-price="980"
+              title="Save"
             >
-              <button
-                class="fav-btn"
-                data-name="Ayutthaya"
-                data-image="img/thailand.jpg"
-                data-country="Thailand · Asia"
-                data-price="950"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Ayutthaya</h3>
-                <p class="country">Thailand · Asia</p>
-                <p>Old temple ruins and big Buddha statues.</p>
-                <div class="card-footer">
-                  <span class="price">from 950 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Bali</h3>
+              <p class="country">Indonesia · Asia</p>
+              <p>Green rice fields, temples and beaches.</p>
+              <div class="card-footer">
+                <span class="price">from 980 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
-          </div>
+            </div>
+          </article>
+
+          <article class="card" style="background-image: url(img/kyoto.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Kyoto"
+              data-image="img/kyoto.jpg"
+              data-country="Japan · Asia"
+              data-price="1100"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Kyoto</h3>
+              <p class="country">Japan · Asia</p>
+              <p>Old temples, gardens and traditional streets.</p>
+              <div class="card-footer">
+                <span class="price">from 1100 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="background-image: url(img/dubai.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Dubai"
+              data-image="img/dubai.jpg"
+              data-country="UAE · Asia"
+              data-price="890"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Dubai</h3>
+              <p class="country">UAE · Asia</p>
+              <p>Tall towers, big malls and desert trips.</p>
+              <div class="card-footer">
+                <span class="price">from 890 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="background-image: url(img/petra.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Petra"
+              data-image="img/petra.jpg"
+              data-country="Jordan · Asia"
+              data-price="760"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Petra</h3>
+              <p class="country">Jordan · Asia</p>
+              <p>An ancient city carved into pink rock.</p>
+              <div class="card-footer">
+                <span class="price">from 760 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="background-image: url(img/thailand.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Ayutthaya"
+              data-image="img/thailand.jpg"
+              data-country="Thailand · Asia"
+              data-price="950"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Ayutthaya</h3>
+              <p class="country">Thailand · Asia</p>
+              <p>Old temple ruins and big Buddha statues.</p>
+              <div class="card-footer">
+                <span class="price">from 950 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
       <section class="section container" id="africa">
         <h2>Africa</h2>
         <div class="cards">
-          <div class="cards">
-            <article
-              class="card"
-              style="background-image: url(img/capetown.jpg)"
+          <article class="card" style="background-image: url(img/capetown.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Cape Town"
+              data-image="img/capetown.jpg"
+              data-country="South Africa · Africa"
+              data-price="1050"
+              title="Save"
             >
-              <button
-                class="fav-btn"
-                data-name="Cape Town"
-                data-image="img/capetown.jpg"
-                data-country="South Africa · Africa"
-                data-price="1050"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Cape Town</h3>
-                <p class="country">South Africa · Africa</p>
-                <p>Table Mountain, beaches and wild nature.</p>
-                <div class="card-footer">
-                  <span class="price">from 1050 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Cape Town</h3>
+              <p class="country">South Africa · Africa</p>
+              <p>Table Mountain, beaches and wild nature.</p>
+              <div class="card-footer">
+                <span class="price">from 1050 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="card" style="background-image: url(img/giza.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Giza"
-                data-image="img/giza.jpg"
-                data-country="Egypt · Africa"
-                data-price="720"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Giza</h3>
-                <p class="country">Egypt · Africa</p>
-                <p>The great pyramids and the Sphinx.</p>
-                <div class="card-footer">
-                  <span class="price">from 720 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="card" style="background-image: url(img/sahara.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Sahara"
-                data-image="img/sahara.jpg"
-                data-country="Morocco · Africa"
-                data-price="680"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Sahara</h3>
-                <p class="country">Morocco · Africa</p>
-                <p>Golden dunes, camels and starry nights.</p>
-                <div class="card-footer">
-                  <span class="price">from 680 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
-              </div>
-            </article>
-
-            <article
-              class="card"
-              style="background-image: url(img/marrakech.jpg)"
+          <article class="card" style="background-image: url(img/giza.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Giza"
+              data-image="img/giza.jpg"
+              data-country="Egypt · Africa"
+              data-price="720"
+              title="Save"
             >
-              <button
-                class="fav-btn"
-                data-name="Marrakech"
-                data-image="img/marrakech.jpg"
-                data-country="Morocco · Africa"
-                data-price="650"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Marrakech</h3>
-                <p class="country">Morocco · Africa</p>
-                <p>Colorful markets, palaces and old streets.</p>
-                <div class="card-footer">
-                  <span class="price">from 650 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Giza</h3>
+              <p class="country">Egypt · Africa</p>
+              <p>The great pyramids and the Sphinx.</p>
+              <div class="card-footer">
+                <span class="price">from 720 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article
-              class="card"
-              style="background-image: url(img/zanzibar.jpg)"
+          <article class="card" style="background-image: url(img/sahara.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Sahara"
+              data-image="img/sahara.jpg"
+              data-country="Morocco · Africa"
+              data-price="680"
+              title="Save"
             >
-              <button
-                class="fav-btn"
-                data-name="Zanzibar"
-                data-image="img/zanzibar.jpg"
-                data-country="Tanzania · Africa"
-                data-price="1150"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Zanzibar</h3>
-                <p class="country">Tanzania · Africa</p>
-                <p>White sand, palm trees and blue water.</p>
-                <div class="card-footer">
-                  <span class="price">from 1150 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Sahara</h3>
+              <p class="country">Morocco · Africa</p>
+              <p>Golden dunes, camels and starry nights.</p>
+              <div class="card-footer">
+                <span class="price">from 680 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
-          </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            style="background-image: url(img/marrakech.jpg)"
+          >
+            <button
+              class="fav-btn"
+              data-name="Marrakech"
+              data-image="img/marrakech.jpg"
+              data-country="Morocco · Africa"
+              data-price="650"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Marrakech</h3>
+              <p class="country">Morocco · Africa</p>
+              <p>Colorful markets, palaces and old streets.</p>
+              <div class="card-footer">
+                <span class="price">from 650 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="background-image: url(img/zanzibar.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Zanzibar"
+              data-image="img/zanzibar.jpg"
+              data-country="Tanzania · Africa"
+              data-price="1150"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Zanzibar</h3>
+              <p class="country">Tanzania · Africa</p>
+              <p>White sand, palm trees and blue water.</p>
+              <div class="card-footer">
+                <span class="price">from 1150 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
       <section class="section container" id="america">
         <h2>America</h2>
         <div class="cards">
-          <div class="cards">
-            <article
-              class="card"
-              style="background-image: url(img/new-york.jpg)"
+          <article class="card" style="background-image: url(img/new-york.jpg)">
+            <button
+              class="fav-btn"
+              data-name="New York"
+              data-image="img/new-york.jpg"
+              data-country="USA · America"
+              data-price="900"
+              title="Save"
             >
-              <button
-                class="fav-btn"
-                data-name="New York"
-                data-image="img/new-york.jpg"
-                data-country="USA · America"
-                data-price="900"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>New York</h3>
-                <p class="country">USA · America</p>
-                <p>Skyscrapers, Central Park and city lights.</p>
-                <div class="card-footer">
-                  <span class="price">from 900 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>New York</h3>
+              <p class="country">USA · America</p>
+              <p>Skyscrapers, Central Park and city lights.</p>
+              <div class="card-footer">
+                <span class="price">from 900 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article
-              class="card"
-              style="background-image: url(img/grand-canyon.jpg)"
+          <article
+            class="card"
+            style="background-image: url(img/grand-canyon.jpg)"
+          >
+            <button
+              class="fav-btn"
+              data-name="Grand Canyon"
+              data-image="img/grand-canyon.jpg"
+              data-country="USA · America"
+              data-price="1000"
+              title="Save"
             >
-              <button
-                class="fav-btn"
-                data-name="Grand Canyon"
-                data-image="img/grand-canyon.jpg"
-                data-country="USA · America"
-                data-price="1000"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Grand Canyon</h3>
-                <p class="country">USA · America</p>
-                <p>Huge red rocks and amazing views.</p>
-                <div class="card-footer">
-                  <span class="price">from 1000 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Grand Canyon</h3>
+              <p class="country">USA · America</p>
+              <p>Huge red rocks and amazing views.</p>
+              <div class="card-footer">
+                <span class="price">from 1000 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="card" style="background-image: url(img/machu.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Machu Picchu"
-                data-image="img/machu.jpg"
-                data-country="Peru · America"
-                data-price="1200"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Machu Picchu</h3>
-                <p class="country">Peru · America</p>
-                <p>An old Inca city high in the Andes mountains.</p>
-                <div class="card-footer">
-                  <span class="price">from 1200 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
-              </div>
-            </article>
-
-            <article
-              class="card"
-              style="background-image: url(img/chichen.jpg)"
+          <article class="card" style="background-image: url(img/machu.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Machu Picchu"
+              data-image="img/machu.jpg"
+              data-country="Peru · America"
+              data-price="1200"
+              title="Save"
             >
-              <button
-                class="fav-btn"
-                data-name="Chichen Itza"
-                data-image="img/chichen.jpg"
-                data-country="Mexico · America"
-                data-price="950"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Chichen Itza</h3>
-                <p class="country">Mexico · America</p>
-                <p>A famous Maya pyramid in the jungle.</p>
-                <div class="card-footer">
-                  <span class="price">from 950 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Machu Picchu</h3>
+              <p class="country">Peru · America</p>
+              <p>An old Inca city high in the Andes mountains.</p>
+              <div class="card-footer">
+                <span class="price">from 1200 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="card" style="background-image: url(img/rio.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Rio de Janeiro"
-                data-image="img/rio.jpg"
-                data-country="Brazil · America"
-                data-price="1100"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Rio de Janeiro</h3>
-                <p class="country">Brazil · America</p>
-                <p>Beaches, samba and the Christ statue.</p>
-                <div class="card-footer">
-                  <span class="price">from 1100 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+          <article class="card" style="background-image: url(img/chichen.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Chichen Itza"
+              data-image="img/chichen.jpg"
+              data-country="Mexico · America"
+              data-price="950"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Chichen Itza</h3>
+              <p class="country">Mexico · America</p>
+              <p>A famous Maya pyramid in the jungle.</p>
+              <div class="card-footer">
+                <span class="price">from 950 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
-          </div>
+            </div>
+          </article>
+
+          <article class="card" style="background-image: url(img/rio.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Rio de Janeiro"
+              data-image="img/rio.jpg"
+              data-country="Brazil · America"
+              data-price="1100"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Rio de Janeiro</h3>
+              <p class="country">Brazil · America</p>
+              <p>Beaches, samba and the Christ statue.</p>
+              <div class="card-footer">
+                <span class="price">from 1100 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
       <section class="section container" id="oceania">
         <h2>Oceania</h2>
         <div class="cards">
-          <div class="cards">
-            <article class="card" style="background-image: url(img/sydney.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Sydney"
-                data-image="img/sydney.jpg"
-                data-country="Australia · Oceania"
-                data-price="1400"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Sydney</h3>
-                <p class="country">Australia · Oceania</p>
-                <p>The Opera House, harbour and sunny beaches.</p>
-                <div class="card-footer">
-                  <span class="price">from 1400 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
-              </div>
-            </article>
-
-            <article
-              class="card"
-              style="background-image: url(img/bora-bora.jpg)"
+          <article class="card" style="background-image: url(img/sydney.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Sydney"
+              data-image="img/sydney.jpg"
+              data-country="Australia · Oceania"
+              data-price="1400"
+              title="Save"
             >
-              <button
-                class="fav-btn"
-                data-name="Bora Bora"
-                data-image="img/bora-bora.jpg"
-                data-country="French Polynesia · Oceania"
-                data-price="2200"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Bora Bora</h3>
-                <p class="country">French Polynesia · Oceania</p>
-                <p>Houses on the water and a blue lagoon.</p>
-                <div class="card-footer">
-                  <span class="price">from 2200 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Sydney</h3>
+              <p class="country">Australia · Oceania</p>
+              <p>The Opera House, harbour and sunny beaches.</p>
+              <div class="card-footer">
+                <span class="price">from 1400 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="card" style="background-image: url(img/fiji.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Fiji"
-                data-image="img/fiji.jpg"
-                data-country="Fiji · Oceania"
-                data-price="1800"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Fiji</h3>
-                <p class="country">Fiji · Oceania</p>
-                <p>Small islands, coral and warm water.</p>
-                <div class="card-footer">
-                  <span class="price">from 1800 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
-              </div>
-            </article>
-
-            <article
-              class="card"
-              style="background-image: url(img/queenstown.jpg)"
+          <article
+            class="card"
+            style="background-image: url(img/bora-bora.jpg)"
+          >
+            <button
+              class="fav-btn"
+              data-name="Bora Bora"
+              data-image="img/bora-bora.jpg"
+              data-country="French Polynesia · Oceania"
+              data-price="2200"
+              title="Save"
             >
-              <button
-                class="fav-btn"
-                data-name="Queenstown"
-                data-image="img/queenstown.jpg"
-                data-country="New Zealand · Oceania"
-                data-price="1600"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Queenstown</h3>
-                <p class="country">New Zealand · Oceania</p>
-                <p>Mountains, lakes and adventure sports.</p>
-                <div class="card-footer">
-                  <span class="price">from 1600 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Bora Bora</h3>
+              <p class="country">French Polynesia · Oceania</p>
+              <p>Houses on the water and a blue lagoon.</p>
+              <div class="card-footer">
+                <span class="price">from 2200 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
+            </div>
+          </article>
 
-            <article class="card" style="background-image: url(img/reef.jpg)">
-              <button
-                class="fav-btn"
-                data-name="Great Barrier Reef"
-                data-image="img/reef.jpg"
-                data-country="Australia · Oceania"
-                data-price="1500"
-                title="Save"
-              >
-                ♡
-              </button>
-              <div class="card-body">
-                <h3>Great Barrier Reef</h3>
-                <p class="country">Australia · Oceania</p>
-                <p>The biggest coral reef in the world.</p>
-                <div class="card-footer">
-                  <span class="price">from 1500 €</span>
-                  <a href="planner.html" class="btn btn-small">Plan trip</a>
-                </div>
+          <article class="card" style="background-image: url(img/fiji.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Fiji"
+              data-image="img/fiji.jpg"
+              data-country="Fiji · Oceania"
+              data-price="1800"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Fiji</h3>
+              <p class="country">Fiji · Oceania</p>
+              <p>Small islands, coral and warm water.</p>
+              <div class="card-footer">
+                <span class="price">from 1800 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
               </div>
-            </article>
-          </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            style="background-image: url(img/queenstown.jpg)"
+          >
+            <button
+              class="fav-btn"
+              data-name="Queenstown"
+              data-image="img/queenstown.jpg"
+              data-country="New Zealand · Oceania"
+              data-price="1600"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Queenstown</h3>
+              <p class="country">New Zealand · Oceania</p>
+              <p>Mountains, lakes and adventure sports.</p>
+              <div class="card-footer">
+                <span class="price">from 1600 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" style="background-image: url(img/reef.jpg)">
+            <button
+              class="fav-btn"
+              data-name="Great Barrier Reef"
+              data-image="img/reef.jpg"
+              data-country="Australia · Oceania"
+              data-price="1500"
+              title="Save"
+            >
+              ♡
+            </button>
+            <div class="card-body">
+              <h3>Great Barrier Reef</h3>
+              <p class="country">Australia · Oceania</p>
+              <p>The biggest coral reef in the world.</p>
+              <div class="card-footer">
+                <span class="price">from 1500 €</span>
+                <a href="planner.html" class="btn btn-small">Plan trip</a>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
     </main>
@@ -683,7 +671,9 @@
         </div>
       </div>
       <p class="copy">&copy; 2026 TripNest. Web Design project.</p>
-      <script src="js/favorites.js"></script>
     </footer>
+
+    <script src="js/menu.js"></script>
+    <script src="js/favorites.js"></script>
   </body>
 </html>
